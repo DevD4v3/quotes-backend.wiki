@@ -14,7 +14,7 @@ You can consume the API with this provider:
 https://quotes-back.herokuapp.com/
 ```
 The first thing you must do is to authenticate yourself, so you must send in the body of the HTTP request the credentials:
-```
+```json
 {
     "username": "admin",
     "password": "1234"
@@ -37,7 +37,7 @@ The URL to create a medical appointment would be:
 https://quotes-back.herokuapp.com/api/v1/quotes
 ```
 The following must be included in the body of the request:
-```
+```json
 {
     "client_name": "Test",
     "issue" : "Test",
