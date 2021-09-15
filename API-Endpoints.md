@@ -1,3 +1,4 @@
+## Endpoints
 | Verb             | URI                 | Actions                                       |
 |------------------|---------------------|-----------------------------------------------|
 | POST             | /api/v1/quotes      | Send a medical appointment                    |
@@ -9,10 +10,14 @@
 | PUT              | /api/v1/logout      | Log out and update the user token to NULL     |
 | GET              | /api/v1/user        | Get the current user                          |
 
+## Provider
 You can consume the API with this provider: 
 ```
 https://quotes-back.herokuapp.com/
 ```
+
+## Login
+
 The first thing you must do is to authenticate yourself, so you must send in the body of the HTTP request the credentials:
 ```json
 {
@@ -24,6 +29,9 @@ And the URL:
 ```
 https://quotes-back.herokuapp.com/api/v1/login
 ```
+
+## Attributes
+
 The valid attributes (fields) that may appear in the HTTP request when sending or updating a medical appointment are:
 | Atributte        |
 |------------------|
@@ -31,6 +39,8 @@ The valid attributes (fields) that may appear in the HTTP request when sending o
 | issue            |
 | observation      |
 | target_date      |
+
+## Create a medical appointment
 
 The URL to create a medical appointment would be:
 ```
@@ -46,6 +56,8 @@ The following must be included in the body of the request:
 }
 ```
 **Note:** The body must be in JSON format.
+
+## Update a medical appointment
 
 To update a medical appointment is simple:
 ```
